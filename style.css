@@ -1,0 +1,29 @@
+.study-lol-button-custom {
+  /* レイアウト */
+  display: block; /* タイトルの下、一行を専有する */
+  width: 100%;    /* 親(タイトルエリア)の幅いっぱいに広がる */
+  margin-top: 12px;  /* タイトルとの間に隙間を空ける */
+  padding: 10px;
+
+  /* 見た目 (リクエスト通り、分かりやすく色付け) */
+  background-color: #0d6efd; /* 目立つ青色 */
+  color: white;             /* 文字は白 */
+  border: 2px solid #0a58ca; /* 少し濃い青の枠線 */
+  border-radius: 12px;      /* 角を丸くする */
+  
+  /* 文字 */
+  font-size: 15px;
+  font-weight: bold;
+  font-family: "Roboto", "Arial", sans-serif;
+  text-align: center;
+  
+  /* 動作 */
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* マウスを乗せた時の色 */
+.study-lol-button-custom:hover {
+  background-color: #0a58ca; /* 少し濃い青 */
+  border-color: #084298;
+}

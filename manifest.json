@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Study.lol Summarizer Button",
+  "version": "1.0",
+  "description": "YouTube 動画ページに「Study.lol で要約」ボタンを追加します",
+  "icons": {
+    "128": "icon.png" 
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/watch*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
